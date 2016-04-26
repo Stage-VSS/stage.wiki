@@ -1,6 +1,6 @@
 ## Introduction
 
-Maintaining a consistent coding conventions helps keep the Stage codebase readable and maintainable. This style guide has been created to guide the creation of code in the project.
+Maintaining a consistent coding conventions helps keep the Stage codebase readable and maintainable. This style guide has been created to guide writing code for the project.
 
 ## Guide
 
@@ -88,7 +88,7 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
 
   methods (SetAccess = protected, Abstract)
   ```
-  
+
 - In general, add a space after commas. Vector/cell indices and anonymous function inputs are possible exceptions.
 
 ### Ordering
