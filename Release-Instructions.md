@@ -4,7 +4,7 @@ Stage does not currently have an automated release system. These release instruc
 
 ## Instructions
 
-**Build the server app package:**
+### Build the server app package
   1. Open the stage2-server submodule directory within the stage2 repository
   1. Pull the latest stage2-server repository changes and ensure everything is up-to-date by running: `git pull; git submodule foreach --recursive "(git checkout master; git pull)"; git status`
   1. Add the lib and src directory and their child directories to the MATLAB path
@@ -14,7 +14,7 @@ Stage does not currently have an automated release system. These release instruc
   1. Edit `stageui.app.App` and make sure the version matches the next release version number
   1. Package the app by running: `package`
 
-**Build the toolbox package:**
+### Build the toolbox package
   1. Open the stage2 repository root directory
   1. Pull the latest stage2 repository changes and ensure everything is up-to-date by running: `git pull; git submodule foreach --recursive "(git checkout master; git pull)"; git status`
   1. Edit `stage.app.App` and make sure the version matches the next release version number (*this should generally be the same number used while building the server app*)
