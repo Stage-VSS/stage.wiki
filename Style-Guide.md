@@ -17,17 +17,19 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
       settings
   end
   ```
-  
+
 - Function/method names are lowerCamelCase
   ```matlab
   function loadSettings(obj)
   ```
+
 - Event names are UpperCamelCase
   ```matlab
   events
       SelectedParent
   end
   ```
+
 - Local variables are lowerCamelCase
   ```matlab
   function v = getProperty(obj, name)
@@ -56,6 +58,7 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
 
   end
   ```
+
 - Function/method declarations have no space between variables and surrounding brackets/parenthesis and no brackets unless required for multiple outputs
   ```matlab
   function myFunction()
@@ -64,6 +67,7 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
 
   function [out1, out2, out3] = myFunction(obj, in1, in2)
   ```
+
 - Function/method calls match the spacing format of function declarations
   ```matlab
   myFunction()
@@ -72,16 +76,19 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
 
   [out1, out2, out3] = obj.myFunction(in1, in2)
   ```
+
 - Anonymous functions may have no space between input arguments
   ```matlab
   @(in1,in2)in1 + in2;
   ```
+
 - Attributes have one space between keyword and attribute specification
   ```matlab
   properties (Constant, Abstract)
 
   methods (SetAccess = protected, Abstract)
   ```
+  
 - In general, add a space after commas. Vector/cell indices and anonymous function inputs are possible exceptions.
 
 ### Ordering
