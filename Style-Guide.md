@@ -9,6 +9,7 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
   ```matlab
   classdef MyAwesomeClass
   ```
+
 - Property names are lowerCamelCase
   ```matlab
   properties
@@ -16,6 +17,7 @@ Maintaining a consistent coding conventions helps keep the Stage codebase readab
       settings
   end
   ```
+  
 - Function/method names are lowerCamelCase
   ```matlab
   function loadSettings(obj)
