@@ -6,5 +6,5 @@ Stage is a MATLAB-based visual stimulus system for vision research. It provides 
 ### [Getting Started](Getting-Started)  
 Learn the basics of Stage
 
-### [Stage Development](Stage-Development)
+### [Stage Development](Stage-Development)  
 Information for Stage developers
