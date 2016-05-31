@@ -12,7 +12,7 @@ Create visual stimulus routines
 ### [Stage Server](Stage-Server)
 Run stimulus routines across MATLAB sessions
 
-### [Symphony Integration](Symphony)
+### [Symphony Integration](Symphony-Integration)
 Integrate Stage with Symphony
 
 ### [Stage Development](Stage-Development)
