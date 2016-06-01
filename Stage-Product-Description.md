@@ -4,8 +4,8 @@ Stage is a MATLAB based visual stimulus system for vision research. It provides 
 
 ### Key Features
 - Support for a wide variety of visual stimuli
-- Support for real-time and pre-rendered stimulus presentation
+- Support for real-time transparency masks and convolution filters
 - Stage Server app for remote stimulus presentation
 - Seamless integration with Symphony
-- Built on modern OpenGL
+- Built for modern OpenGL
 - Free and open source
