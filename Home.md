@@ -10,7 +10,7 @@ Learn the basics of Stage
 Create visual stimulus routines
 
 ### [Stage Server](Stage-Server)
-Run stimulus routines across MATLAB sessions
+Run stimulus routines across a network
 
 ### [Symphony Integration](Symphony-Integration)
 Integrate Stage with Symphony
