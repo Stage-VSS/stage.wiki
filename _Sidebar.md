@@ -6,6 +6,7 @@
 - [Presentations](Presentations)
   - [Create a Presentation](Create-a-Presentation)
 - [Stage Server](Stage-Server)
+  - [App Basics](App-Basics)
 - [Symphony Integration](Symphony-Integration)
 - [Stage Development](Stage-Development)
   - [Release Instructions](Release-Instructions)

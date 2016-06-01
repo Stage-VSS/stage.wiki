@@ -1,10 +1,5 @@
 <!-- description: Integrate Stage with Symphony -->
 
-## Tutorials
-<ul class="list-unstyled">
-
-</ul>
-
 ## Examples
 ### Rig Descriptions
 <ul class="list-unstyled">
