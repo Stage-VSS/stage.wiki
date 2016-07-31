@@ -1,8 +1,3 @@
----
-page.title: Getting Started
-description: Learn the basics of Stage
----
-
 <!-- description: Learn the basics of Stage -->
 
 <ul class="list-unstyled">
