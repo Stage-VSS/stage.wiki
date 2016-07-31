@@ -1,3 +1,4 @@
 # Summary
 
-* [Introduction](README)
+- [Introduction](README)
+- [Getting Started](Getting-Started)
