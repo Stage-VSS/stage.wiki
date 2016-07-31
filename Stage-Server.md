@@ -4,5 +4,5 @@ Stage includes a Stage Server app to enable remote stimulus presentation across 
 
 ## Tutorials
 <ul class="list-unstyled">
-<li><a href="App-Basics">App Basics</a></li>
+<li><a href="App-Basics.md">App Basics</a></li>
 </ul>
