@@ -1,4 +1,4 @@
 # Summary
 
-- [Introduction](README)
-- [Getting Started](Getting-Started)
+- [Introduction](README.md)
+- [Getting Started](Getting-Started.md)
